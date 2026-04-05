@@ -1,0 +1,65 @@
+@import "tailwindcss" source("../");
+
+:root {
+  --color-primary: #cc0000;
+  --color-primary-dark: #990000;
+  --color-saffron: #ff6600;
+  --color-green-india: #138808;
+  --color-navy: #1a1a2e;
+}
+
+body {
+  @apply m-0;
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, "Roboto", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f5f5f5;
+  color: #1a1a1a;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+
+@keyframes ticker-scroll {
+  0%   { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+.ticker-animate {
+  animation: ticker-scroll 35s linear infinite;
+  white-space: nowrap;
+  display: inline-block;
+}
+.ticker-animate:hover {
+  animation-play-state: paused;
+}
+
+.news-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.news-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+.hero-gradient {
+  background: linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.35) 55%, transparent 100%);
+}
+
+.section-header {
+  border-left: 4px solid #cc0000;
+  padding-left: 10px;
+}
+
+.news-image {
+  object-fit: cover;
+  background-color: #e5e7eb;
+}
+
+.sidebar-scroll {
+  max-height: 620px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #cc0000 #f5f5f5;
+}
